@@ -1,0 +1,71 @@
+<!-- task01-landing.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+   <title>Creative Landing Page</title>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <nav id="navbar">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+    <h1>Unleash Your Creativity</h1>
+    <p>Discover a vibrant landing page with modern design, smooth animations, and a touch of magic.</p>
+    <button class="cta-btn" onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})">Explore Features</button>
+  </header>
+
+  <section id="features">
+    <h2 style="text-align:center;">✨ Features</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-icon">🎨</span>
+        <h3>Stunning Gradients</h3>
+        <p>Beautiful backgrounds and color transitions for a modern look.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">⚡</span>
+        <h3>Animated Effects</h3>
+        <p>Smooth transitions and lively hover animations throughout the site.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">📱</span>
+        <h3>Responsive Design</h3>
+        <p>Perfectly adapts to any device, from mobile to desktop.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🧩</span>
+        <h3>Creative Elements</h3>
+        <p>Unique icons, cards, and interactive sections for engagement.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🧭</span>
+        <h3>Smooth Navigation</h3>
+        <p>Easy and intuitive navigation with smooth scrolling.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 style="text-align:center;">📞 Contact</h2>
+    <div style="display: flex; justify-content: center; margin-top: 2.5rem;">
+      <form class="contact-form" style="background: #fff; border-radius: 18px; box-shadow: 0 4px 16px rgba(67,198,172,0.10); padding: 2.5rem 2rem; min-width: 320px; max-width: 400px; width: 100%; display: flex; flex-direction: column; align-items: center;">
+        <h3 style="margin-bottom: 1.5rem; color: #191654;">Send a Message</h3>
+        <input type="text" placeholder="Your Name" required style="width: 100%; margin-bottom: 1rem; padding: 0.7rem 1rem; border-radius: 8px; border: 1px solid #43c6ac; font-size: 1rem;">
+        <input type="email" placeholder="Your Email" required style="width: 100%; margin-bottom: 1rem; padding: 0.7rem 1rem; border-radius: 8px; border: 1px solid #43c6ac; font-size: 1rem;">
+        <textarea rows="4" placeholder="Your Message" required style="width: 100%; margin-bottom: 1.5rem; padding: 0.7rem 1rem; border-radius: 8px; border: 1px solid #43c6ac; font-size: 1rem;"></textarea>
+        <button type="submit" style="padding: 0.7rem 2rem; border-radius: 8px; background: linear-gradient(90deg, #43c6ac 0%, #ffb347 100%); color: #191654; border: none; font-weight: bold; font-size: 1.1rem; cursor: pointer; box-shadow: 0 2px 8px rgba(67,198,172,0.10); transition: background 0.3s, transform 0.2s;">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+ <script src="landing.js"></script>
+</body>
+</html>
